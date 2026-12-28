@@ -1,13 +1,10 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-import { BlockComponent } from './block-component/block-component';
+import { Component } from '@angular/core';
+import { UserProfile } from './user-profile/user-profile';
 
 @Component({
-  imports: [RouterOutlet, BlockComponent],
+  imports: [UserProfile],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
-export class App {
-  protected readonly title = signal('Angular-Challenge-2');
-}
+export class App {}

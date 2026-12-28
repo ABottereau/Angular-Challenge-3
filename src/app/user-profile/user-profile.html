@@ -1,0 +1,25 @@
+<article class="card">
+  <img
+    class="photo"
+    [src]="user.photo"
+    [alt]="'Photo de ' + user.firstName + ' ' + user.name"
+  />
+
+  <h2>{{ user.name }} {{ user.firstName }}</h2>
+
+  <p class="age" [hidden]="ageHidden">Âge : {{ user.age }}</p>
+
+  <p class="quote">{{ user.quote }}</p>
+
+  <label class="quote-field">
+    Citation
+    <input
+      type="text"
+      name="quote"
+      [(ngModel)]="user.quote"
+      placeholder="Saisir une citation"
+    />
+  </label>
+
+  <button type="button" (click)="hideAge()">Masquer l'âge</button>
+</article>
